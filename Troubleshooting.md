@@ -47,7 +47,6 @@ If you had to do this, you may not have received the **authorBotId**, **userBotI
 
 We are currently looking into how to make this process more resilient to intermittent failures.
 
-
 ## 2. App Deployment failure - RoleAssignmentUpdateNotPermitted
 Error Logs: 
 ```
@@ -87,7 +86,6 @@ Verify if the below permissions has been added to the graph app registration and
 
 ![Screenshot of troubleshooting permission error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_permissionerror.png)
 
-
 ## 4. Multiple instance of Company Communicator in the same tenant action items.
 
 #### Steps
@@ -108,7 +106,7 @@ If you miss updating “User App External Id” in step 2, you can update the va
 
 * Go to second instance azure resource group. Open the App service and click on Configuration (in left navigation). Update “UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and then on “save” and restart app service.
 
-* Go to second instance azure resource group. Open function app which is ending with “-prep-function” and click on Configuration (in left navigation).Update the“UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and the on “save” and restart function app.
+* Go to second instance azure resource group. Open function app which is ending with “-prep-function” and click on Configuration (in left navigation).Update the “UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and the on “save” and restart function app.
 
 ## 5. App service Sync throws npm error
 
@@ -144,8 +142,6 @@ This issue occurs when attempting multiple times node modules are installed by c
 
     ![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_appservicesyncerror_3.png)
 
-
-
 ## 6. Proactive app installation is not working
 If proactive app installation for a user is not working as expected, make sure you have performed the following:
 
@@ -168,14 +164,12 @@ Teams only show up when the user app is installed to specific Teams in the tenan
 
 ![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
 
-
-
 ## 9. User is getting DeltaLink older than 30 days is not supported error.
 
 #### Fix
-This issue occurs when attempting multiple times node modules are insatlled by changing the branch endpoint.
+This issue occurs when attempting multiple times node modules are installed by changing the branch endpoint.
 
-1. Go to Resource Group which was created and then to to storage account.
+1. Go to Resource Group which was created and then to storage account.
 
 2. Click on storage preview. Expand **Tables** section
 
