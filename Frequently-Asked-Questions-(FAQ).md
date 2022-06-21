@@ -24,14 +24,14 @@ Yes. Bot Channels Registration only supports multi-tenant account types. Please 
 ### 4. How to clone the GitHub repository?
 Please follow this [link](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) for detailed instructions on cloning GitHub repository to create a local copy on your computer and sync between the two locations.
 
-### 5. I'm using v4.1 Company Communicator. When I resync the Company Communicator, can I set up the v4.1 branch instead of master or v4.1.x?
+### 5. I'm using v4.1 Company Communicator. When I resync the Company Communicator, can I set up the v4.1 branch instead of main or v4.1.x?
 If you're planning to deploy version ~4, you can select the branch as v4.x but it will not point to the specific 4.1 version. Instead, it will have the highest 4.x version i.e., v4.1.5. 
 
 ### 6. Can I change the app service plan without any issues? 
 Yes, the app service plan can be changed to S1 without going for re-deployment. The recommended instance is S2 for better performance, however the app will work for S1 as well, provided the messages sent to limited users. 
 
 ### 7. When I export the results of a sent message the author bot on the desktop client shows "Go back to the main window to see this content". 
- ![Go Back To the Main Window](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/go_back_main_window.png)
+ ![Go Back To the Main Window](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/go_back_main_window.png)
  
  The issue seems specific to your Teams setup and not related to the Company Communicator app. 
 
@@ -45,4 +45,4 @@ Yes, refer below on the versions and the volumes that CC supports sending,
 The default app service plan for CC deployment is Windows, if you want to use Linux, then you need to customize the ARM template to deploy it using Linux and go for fresh installation with the customized version. 
 
 ### 10. How do I know the version of the app? 
-![Version of the app](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/version_app.png)
+![Version of the app](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/version_app.png)
