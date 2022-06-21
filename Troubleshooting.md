@@ -35,7 +35,7 @@ There are certain issues that can arise that are common to many of the app templ
 The resource type `Microsoft.Web/sites/sourcecontrols` failed to deploy. The transitive dependency set of the front-end web app pulls in over 1,000 NPM packages, and sometimes there is an error fetching all of the packages.
 
 #### Fix
-![Screenshot of refreshing code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_sourcecontrols.png)
+![Screenshot of refreshing code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_sourcecontrols.png)
 1. Go to the "Deployment center" section of the app service that failed to deploy.
 2. Click on "Sync" to restart the deployment.
 
@@ -46,6 +46,7 @@ If you had to do this, you may not have received the **authorBotId**, **userBotI
 * **appDomain:** This is the base domain for the Company Communicator app. It is the value in the "AzureAd:ApplicationIdURI" field of your configuration without the "api://" e.g. appName.azurefd.net. For the following steps, it will be referred to as %appDomain%.
 
 We are currently looking into how to make this process more resilient to intermittent failures.
+
 
 ## 2. App Deployment failure - RoleAssignmentUpdateNotPermitted
 Error Logs: 
@@ -65,7 +66,7 @@ This issue occurs when attempting multiple deployments with the same GUID. As pe
 1. Go to the Azure portal and delete the existing resources.
 2. Update the below fields with newly generated valid GUIDs during the re-deployment. Any online tool can be used to generate a valid GUID. 
 
-![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_roleassignmenterror.png)
+![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_roleassignmenterror.png)
 
 ## 3. Send in chat to members of the following M365 groups, Distribution groups or Security groups option is Disabled.
 
@@ -84,7 +85,8 @@ Verify if the below permissions has been added to the graph app registration and
     * TeamsAppInstallation.ReadWriteForUser.All
 
 
-![Screenshot of troubleshooting permission error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_permissionerror.png)
+![Screenshot of troubleshooting permission error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_permissionerror.png)
+
 
 ## 4. Multiple instance of Company Communicator in the same tenant action items.
 
@@ -96,7 +98,7 @@ To deploy the second instance of company communicator in single-tenant
 2. While doing ARM Template deployment, update “User App External Id” with following different value example: `148a66bb-e83d-425a-927d-09f4299a9275`
 3. Update the below fields with newly generated valid GUIDs during the re-deployment. Any online tool can be used to generate a valid GUID. 
 
-![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_roleassignmenterror.png)
+![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_roleassignmenterror.png)
 
 4. Proceed with remaining steps 3, 4 of [Deployment Guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/wiki/Deployment-guide).
 5. In Step 5, Please update user app manifest id from `148a66bb-e83d-425a-927d-09f4299a9274` to `148a66bb-e83d-425a-927d-09f4299a9275` and please update author app manifest id from `1c07cd26-a088-4db8-8928-ace382fa219f` to `1c07cd26-a088-4db8-8928-ace382fa219d` (Different value)
@@ -106,7 +108,7 @@ If you miss updating “User App External Id” in step 2, you can update the va
 
 * Go to second instance azure resource group. Open the App service and click on Configuration (in left navigation). Update “UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and then on “save” and restart app service.
 
-* Go to second instance azure resource group. Open function app which is ending with “-prep-function” and click on Configuration (in left navigation).Update the “UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and the on “save” and restart function app.
+* Go to second instance azure resource group. Open function app which is ending with “-prep-function” and click on Configuration (in left navigation).Update the“UserAppExternalId” value to `148a66bb-e83d-425a-927d-09f4299a9275`. Click on “ok” and the on “save” and restart function app.
 
 ## 5. App service Sync throws npm error
 
@@ -129,18 +131,20 @@ This issue occurs when attempting multiple times node modules are installed by c
 
 1. Go to the Deployment center. Click on Disconnect.
 
-![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_appservicesyncerror_1.png)
+![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_1.png)
 
 2. Wait for 5 to 10 minutes until the entry under the **Logs** tab will be deleted automatically.
 
-![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_appservicesyncerror_2.png)
+![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_2.png)
 
 3. Once the disconnection is completed. Go to Settings and select External Git and add below URL and branch name.
     
     * Repository : https://github.com/OfficeDev/microsoft-teams-apps-company-communicator.git
-    * Branch     : master (If you are using older version of CC, please select the branch name accordingly.)
+    * Branch     : main (If you are using older version of CC, please select the branch name accordingly.)
 
-    ![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_appservicesyncerror_3.png)
+    ![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_3.png)
+
+
 
 ## 6. Proactive app installation is not working
 If proactive app installation for a user is not working as expected, make sure you have performed the following:
@@ -152,7 +156,7 @@ If proactive app installation for a user is not working as expected, make sure y
 
 ## 7. ARM template deployment timeout/error message
 If you encounter the following error message while deploying with the PowerShell script. This is expected and the script will recover from this failure automatically.
-![Screenshot of ARM template deployment timeout](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/ARM-Deployment-Timeout.png)
+![Screenshot of ARM template deployment timeout](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/ARM-Deployment-Timeout.png)
 
 
 ## 8. Cannot find any Teams or Teams Users in the dropdown while sending the message.
@@ -162,21 +166,23 @@ Teams only show up when the user app is installed to specific Teams in the tenan
 
 1. Click on the User App and Add to Specific Teams.
 
-![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
+![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
+
+
 
 ## 9. User is getting DeltaLink older than 30 days is not supported error.
 
 #### Fix
-This issue occurs when attempting multiple times node modules are installed by changing the branch endpoint.
+This issue occurs when attempting multiple times node modules are insatlled by changing the branch endpoint.
 
-1. Go to Resource Group which was created and then to storage account.
+1. Go to Resource Group which was created and then to to storage account.
 
 2. Click on storage preview. Expand **Tables** section
 
 3. Open **UserData** table. Remove the last record where RowKey is entered as	**AllUSersDeltaLink**.
     
 
-    ![Screenshot of troubleshooting deltalink error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_deltalinkerror.png)
+    ![Screenshot of troubleshooting deltalink error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_deltalinkerror.png)
 
 4. Restart all the services.
 
@@ -194,7 +200,7 @@ Teams only show up when the user app is installed to specific Teams in the tenan
 
 The workaround is to add the owners email to the members list so that they will be able to receive the messages.
 
-![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
+![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
 
 
 ## 11. Error when attempting to reuse a Microsoft Azure AD application ID for the bot registration
@@ -224,7 +230,7 @@ App Service deployment failed recently due to deprecation of package version use
 - Go to portal.azure.com. Navigate to resource group where all CC resources are deployed.
 - Click on the app service -> click on Configuration
 - Click on **WEBSITE_NODE_DEFAULT_VERSION.**
-- Update the default value to **16.13.0** (previous value 10.15.2) and save.
+- Update the default value to **16.13.0** (previous value -> 10.15.2) and save.
 - Click on overview and re-start the app service.
 - Once the app service is restarted, navigate to Deployment Center and click on Sync.
 - Wait till the deployment is completed. You can validate this once the status changes to Success under logs. 
