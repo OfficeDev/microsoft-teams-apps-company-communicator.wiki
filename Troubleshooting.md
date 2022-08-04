@@ -35,7 +35,7 @@ There are certain issues that can arise that are common to many of the app templ
 The resource type `Microsoft.Web/sites/sourcecontrols` failed to deploy. The transitive dependency set of the front-end web app pulls in over 1,000 NPM packages, and sometimes there is an error fetching all of the packages.
 
 #### Fix
-![Screenshot of refreshing code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_sourcecontrols.png)
+![Screenshot of refreshing code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_sourcecontrols.png)
 1. Go to the "Deployment center" section of the app service that failed to deploy.
 2. Click on "Sync" to restart the deployment.
 
@@ -66,7 +66,7 @@ This issue occurs when attempting multiple deployments with the same GUID. As pe
 1. Go to the Azure portal and delete the existing resources.
 2. Update the below fields with newly generated valid GUIDs during the re-deployment. Any online tool can be used to generate a valid GUID. 
 
-![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_roleassignmenterror.png)
+![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_roleassignmenterror.png)
 
 ## 3. Send in chat to members of the following M365 groups, Distribution groups or Security groups option is Disabled.
 
@@ -85,7 +85,7 @@ Verify if the below permissions has been added to the graph app registration and
     * TeamsAppInstallation.ReadWriteForUser.All
 
 
-![Screenshot of troubleshooting permission error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_permissionerror.png)
+![Screenshot of troubleshooting permission error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_permissionerror.png)
 
 
 ## 4. Multiple instance of Company Communicator in the same tenant action items.
@@ -98,7 +98,7 @@ To deploy the second instance of company communicator in single-tenant
 2. While doing ARM Template deployment, update “User App External Id” with following different value example: `148a66bb-e83d-425a-927d-09f4299a9275`
 3. Update the below fields with newly generated valid GUIDs during the re-deployment. Any online tool can be used to generate a valid GUID. 
 
-![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_roleassignmenterror.png)
+![Screenshot of troubleshooting roleassignment error code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_roleassignmenterror.png)
 
 4. Proceed with remaining steps 3, 4 of [Deployment Guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/wiki/Deployment-guide).
 5. In Step 5, Please update user app manifest id from `148a66bb-e83d-425a-927d-09f4299a9274` to `148a66bb-e83d-425a-927d-09f4299a9275` and please update author app manifest id from `1c07cd26-a088-4db8-8928-ace382fa219f` to `1c07cd26-a088-4db8-8928-ace382fa219d` (Different value)
@@ -131,18 +131,18 @@ This issue occurs when attempting multiple times node modules are installed by c
 
 1. Go to the Deployment center. Click on Disconnect.
 
-![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_1.png)
+![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_appservicesyncerror_1.png)
 
 2. Wait for 5 to 10 minutes until the entry under the **Logs** tab will be deleted automatically.
 
-![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_2.png)
+![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_appservicesyncerror_2.png)
 
 3. Once the disconnection is completed. Go to Settings and select External Git and add below URL and branch name.
     
     * Repository : https://github.com/OfficeDev/microsoft-teams-apps-company-communicator.git
     * Branch     : main (If you are using older version of CC, please select the branch name accordingly.)
 
-    ![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_appservicesyncerror_3.png)
+    ![Screenshot of troubleshooting app service deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_appservicesyncerror_3.png)
 
 
 
@@ -156,7 +156,7 @@ If proactive app installation for a user is not working as expected, make sure y
 
 ## 7. ARM template deployment timeout/error message
 If you encounter the following error message while deploying with the PowerShell script. This is expected and the script will recover from this failure automatically.
-![Screenshot of ARM template deployment timeout](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/ARM-Deployment-Timeout.png)
+![Screenshot of ARM template deployment timeout](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//ARM-Deployment-Timeout.png)
 
 
 ## 8. Cannot find any Teams or Teams Users in the dropdown while sending the message.
@@ -166,7 +166,7 @@ Teams only show up when the user app is installed to specific Teams in the tenan
 
 1. Click on the User App and Add to Specific Teams.
 
-![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
+![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_teamsnamesemptyerror.png)
 
 
 
@@ -182,7 +182,7 @@ This issue occurs when attempting multiple times node modules are insatlled by c
 3. Open **UserData** table. Remove the last record where RowKey is entered as	**AllUSersDeltaLink**.
     
 
-    ![Screenshot of troubleshooting deltalink error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_deltalinkerror.png)
+    ![Screenshot of troubleshooting deltalink error](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_deltalinkerror.png)
 
 4. Restart all the services.
 
@@ -200,7 +200,7 @@ Teams only show up when the user app is installed to specific Teams in the tenan
 
 The workaround is to add the owners email to the members list so that they will be able to receive the messages.
 
-![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_teamsnamesemptyerror.png)
+![Screenshot of troubleshooting teams not available](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//troubleshooting_teamsnamesemptyerror.png)
 
 
 ## 11. Error when attempting to reuse a Microsoft Azure AD application ID for the bot registration
@@ -222,18 +222,20 @@ If you forgot to copy your **authorBotId**, **userBotId** and **appDomain** valu
 * **userBotId:** This is the user Microsoft Application ID for the Company Communicator app. It can be found in the "UserAppId" field of your configuration e.g. 5630f8a2-c2a0-4cda-bdfa-c2fa87654321. For the following steps, it will be referred to as %userBotId%.
 * **appDomain:** This is the base domain for the Company Communicator app. It is the value in the "AzureAd:ApplicationIdURI" field of your configuration without the "api://" e.g. appName.azurefd.net. For the following steps, it will be referred to as %appDomain%.
 
-## 13. App service deployment fails with the error message "Input string was not in a correct format" due to fsevents package.
-App Service deployment failed recently due to deprecation of package version used in the application, the issue is already fixed and released to GitHub. However, if you've performed the deployment already and wanted to fix the failed deployment, then use the below mentioned work around.
+### 13. PowerShell deployment is successful with the below error?
+
+#### Issue
+   
+![Update author list](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//powershell_deployment_error.png)
 
 #### Fix
 
-- Go to portal.azure.com. Navigate to resource group where all CC resources are deployed.
-- Click on the app service -> click on Configuration
-- Click on **WEBSITE_NODE_DEFAULT_VERSION.**
-- Update the default value to **16.13.0** (previous value -> 10.15.2) and save.
-- Click on overview and re-start the app service.
-- Once the app service is restarted, navigate to Deployment Center and click on Sync.
-- Wait till the deployment is completed. You can validate this once the status changes to Success under logs. 
+If this error occurs, authentication set up might not be completed fully. Please make sure to complete the [set up the authentication](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/wiki/Deployment-guide#3-set-up-authentication) step manually.
+
+The above error occurs due to the mismatch in Azure CLI version. There are two ways to resolve this issue in future,
+
+1. Install [Azure CLI v2.30.0](https://azcliprod.blob.core.windows.net/msi/azure-cli-2.30.0.msi).
+2. Uninstall the Azure CLI from your system and re-run the powershell script in future, the script will automatically install Azure CLI v2.30.0 and authentication steps will be completed.
 
 # Didn't find your problem here?
 Please report the issue [here](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/issues/new)
