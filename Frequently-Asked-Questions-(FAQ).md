@@ -31,7 +31,7 @@ If you're planning to deploy version ~4, you can select the branch as v4.x but i
 Yes, the app service plan can be changed to S1 without going for re-deployment. The recommended instance is S2 for better performance, however the app will work for S1 as well, provided the messages sent to limited users. 
 
 ### 7. When I export the results of a sent message the author bot on the desktop client shows "Go back to the main window to see this content". 
- ![Go Back To the Main Window](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/go_back_main_window.png)
+ ![Go Back To the Main Window](images/go_back_main_window.png)
  
  The issue seems specific to your Teams setup and not related to the Company Communicator app. 
 
@@ -45,4 +45,29 @@ Yes, refer below on the versions and the volumes that CC supports sending,
 The default app service plan for CC deployment is Windows, if you want to use Linux, then you need to customize the ARM template to deploy it using Linux and go for fresh installation with the customized version. 
 
 ### 10. How do I know the version of the app? 
-![Version of the app](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/version_app.png)
+![Version of the app](images/version_app.png)
+
+### 11. Can I update the list of authors after deploying the app?
+Yes, you can update the list of authors after deploying the Company Communicator app by going to the deployed Azure App Service.
+1. Go to deployed Azure Resource Group -> Azure App Service.
+2. Select the configuration blade from the Azure App service and updated the AuthorizedCreatorsUpns app setting value.
+3. Save and then restart the App.
+
+    ![Update author list](images/update_author_list.png)
+
+### 12. How to update the banner title and the logo?
+You can update the banner title and the logo by updating the configuration in Azure app service
+
+1. Go to deployed Azure Resource Group -> Azure App Service.
+1. Select the configuration blade from the Azure App service and update the 'REACT_APP_HEADERIMAGE' and 'REACT_APP_HEADERTEXT' configuration values.
+
+    ![Update banner](images/update_banner_title_logo.png)
+
+1. Save the changes
+1. Navigate to 'Deployment Center' and click 'Sync'
+1. Check the status of the deployment in the 'Logs' tab, once the status is success, the changes will reflect automatically.
+
+    ![Sync changes](images/sync_changes.png)
+
+### 13. Is it possible to format the message in the summary field?
+Yes, you can use markdown tags for formatting the message in the summary. CC v5.2 supports this feature, you can refer [here](https://docs.microsoft.com/en-us/adaptive-cards/authoring-cards/text-features) to know the list of styles supported.
