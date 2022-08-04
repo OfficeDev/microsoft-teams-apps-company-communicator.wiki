@@ -49,13 +49,13 @@ Register three Azure AD application in your tenant's directory: one for author b
     - **Supported account types**: Select "Accounts in any organizational directory" (*refer image below*).
     - Leave the "Redirect URI" field blank for now.
 
-    ![Azure AD app registration page](images/multitenant_app_creation.png)
+    ![Azure AD app registration page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_creation.png)
 
 1. Click **Register** to complete the registration.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_1.png)
+    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_overview_1.png)
 
 1. Go back to "App registrations", then repeat step no. 2 to create another Azure AD application for the author bot.
     - **Name**: Name of your Teams App - if you are following the template for a default deployment, we recommend "Company Communicator Author".
@@ -76,12 +76,12 @@ Register three Azure AD application in your tenant's directory: one for author b
 
     We recommend that you copy the values, we will need them later.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_2.png)
+    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_overview_2.png)
 
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmain%2FDeployment%2Fazuredeploywithcert.json)
+   [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmain%2FDeployment%2Fazuredeploywithcert.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -170,7 +170,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 
 Once that you receive the message that the certificate has been successfully created, you may click on it on the list. You can then see some of the properties. If you click on the current version, you can see the value you specified in the previous step.
 
-![Certificate properties](images/create-certificate.png)
+![Certificate properties](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/create-certificate.png)
 
 Please repeat the steps for User bot certificate and Microsoft Graph app certificate.
 
@@ -179,7 +179,7 @@ Please repeat the steps for User bot certificate and Microsoft Graph app certifi
 Download the certificate for all apps i.e. Author Bot, User Bot, Microsoft Graph app.
 
 You can download by Clicking "Download in CER format" button.
-![Export Certificate](images/export-cert.png)
+![Export Certificate](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/export-cert.png)
 
 ## 5. Upload Certificate Azure AD App
 
@@ -193,7 +193,7 @@ You can download by Clicking "Download in CER format" button.
 
 1. Go to **App Service** page created as part of this deployment.
 1. From the left navigation of your app, **select TLS/SSL settings > Private Key Certificates (.pfx) > Import Key Vault Certificate**
-![Import Key Vault Certificate](images/import-key-vault-cert.png)
+![Import Key Vault Certificate](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/import-key-vault-cert.png)
 1. Use the following table to help you select the certificate.
 
     | Setting | Description |
@@ -203,7 +203,7 @@ You can download by Clicking "Download in CER format" button.
     | Certificate | Select from the list of PKCS12 certificates in the vault. All PKCS12 certificates in the vault are listed with their thumbprints, but not all are supported in App Service. |
 
 1. When the operation completes, you see the certificate in the **Private Key Certificates** list.
-![Import Key Vault certificate finished](images/import-app-service-cert-finished.png)
+![Import Key Vault certificate finished](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/import-app-service-cert-finished.png)
 
 1. Please import all the certificates from the Key Vault.
 1. Repeat the above steps for the function apps.
@@ -295,8 +295,8 @@ Continuing from the Microsoft Graph Azure AD app registration page where we ende
 
     * Click on **Add Permissions** to commit your changes.
 
-    ![Azure AD API permissions](images/multitenant_app_permissions_1.png)
-    ![Azure AD API permissions](images/multitenant_app_permissions_2.png)
+    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_1.png)
+    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_2.png)
 
     > Please refer to [Solution overview](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Solution-overview#microsoft-graph-api) for more details about the above permissions.
 
@@ -335,7 +335,7 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `company-communicator-authors.zip`, so you know that this is the app for the author teams.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-    ![image10](images/file-explorer.png)
+    ![image10](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/file-explorer.png)
 
 1. Delete the `manifest.json` file.
 
