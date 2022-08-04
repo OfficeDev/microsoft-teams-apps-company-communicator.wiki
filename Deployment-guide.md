@@ -49,17 +49,17 @@ Register three Azure AD application in your tenant's directory: one for author b
     - **Supported account types**: Select "Accounts in any organizational directory" (*refer image below*).
     - Leave the "Redirect URI" field blank for now.
 
-    ![Azure AD app registration page](images/multitenant_app_creation.png)
+    ![Azure AD app registration page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_creation.png)
 
 1. Click **Register** to complete the registration.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_1.png)
+    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_overview_1.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-    ![Azure AD app secret](images/multitenant_app_secret.png)
+    ![Azure AD app secret](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_secret.png)
 
 1. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -85,12 +85,12 @@ Register three Azure AD application in your tenant's directory: one for author b
 
     We recommend that you copy the values, we will need them later.
 
-    ![Azure AD app overview page](images/multitenant_app_overview_2.png)
+    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_overview_2.png)
 
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmain%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -255,8 +255,8 @@ Continuing from the Microsoft Graph Azure AD app registration page where we ende
 
     * Click on **Add Permissions** to commit your changes.
 
-    ![Azure AD API permissions](images/multitenant_app_permissions_1.png)
-    ![Azure AD API permissions](images/multitenant_app_permissions_2.png)
+    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_1.png)
+    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_2.png)
 
     > Please refer to [Solution overview](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Solution-overview#microsoft-graph-api) for more details about the above permissions.
 
@@ -295,7 +295,7 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `company-communicator-authors.zip`, so you know that this is the app for the author teams.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-    ![image10](images/file-explorer.png)
+    ![image10](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/file-explorer.png)
 
 1. Delete the `manifest.json` file.
 
