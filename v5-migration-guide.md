@@ -319,3 +319,5 @@ Repeat the steps above but with the file `Manifest\manifest_users.json` and use 
 
 ### Migration Status
 If you have performed all the steps, migration completes after successful deployment.
+
+> **Note:** If latest changes doesn't reflect after upgrading the app, please sign out and sign in again to the teams client or clear the teams cache with the steps mentioned [here](https://docs.microsoft.com/en-us/microsoftteams/troubleshoot/teams-administration/clear-teams-cache).
