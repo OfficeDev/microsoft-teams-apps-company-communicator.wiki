@@ -136,7 +136,7 @@ The hybrid deployment guide considers these multiple Azure subscriptions and Azu
 
 For O365 GCC deployment and Azure Commercial, the same [deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/wiki/Deployment-guide) (available on Company Communicator GitHub repo) can be followed. Use O365 GCC tenant for App registration (Step 1 in deployment guide) and Azure commercial subscription for ARM deployment (Step 2 in deployment guide). Make sure tenant Id of O365 GCC tenant is added during ARM deployment.
  
-# Deployment in O365 GCC tenant and Azure Government subscription
+# Deployment in O365 GCC tenant and Azure Government subscription (Not Supported)
 
 For hybrid deployment, follow these deployment guide steps.
 
