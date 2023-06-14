@@ -266,7 +266,7 @@ Continuing from the Microsoft Graph Azure AD app registration page where we ende
    - Prepare link - https://login.microsoftonline.com/common/adminconsent?client_id=%appId%. Replace the `%appId%` with the `Application (client) ID` of Microsoft Graph Azure AD app (from above).
    - Global Administrator can grant consent using the link above.
 
-    > **Note:** If admin consent is not provided, the third and fourth options to send messages to security groups and send messages to everyone, respectively, within the organization will not function. Additionally, the fourth option will appear as disabled.
+    > **Note:** If admin consent is not provided, the third and fourth options to send messages to security groups and to everyone within the organization will not work. Additionally, the fourth option will appear as disabled.
 
 ## 5. Create the Teams app packages
 

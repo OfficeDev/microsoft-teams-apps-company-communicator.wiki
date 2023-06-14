@@ -28,9 +28,9 @@ Cumulative improvements in Company Communicator App.
 ### Company Communicator feature release notes
 #### 5.4.1 (June 14, 2023)
 ##### Changes introduced
-- Accessibility support for Company Communicator.
 - Enhanced user interface.
-- Upgraded packages for better performance, security, and alert fixes.
+- Upgraded packages (fluentui, typescript, react-redux/scripts) for better UI and security alert fixes.
+- Compliance with Microsoft Accessibility guidelines in Web, Windows and Mac OS.
 
 #### 5.4 (May 10, 2023)
 ##### Changes introduced

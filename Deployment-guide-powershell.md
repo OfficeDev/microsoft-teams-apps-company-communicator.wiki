@@ -78,7 +78,7 @@ To begin, you will need:
 # 2. Update parameters file
 - You will find a `paramters.json` file under Deployment folder. Please update all the parameters.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/param_file.png)
+  ![Powershell deployment guide](images/param_file.png)
 
 - Replace `<<value>>` with appropriate value for all the required fields. Make sure you review the default values for optional fields.
 - You may refer to the following:
@@ -159,56 +159,56 @@ To begin, you will need:
 
 - If the Azure CLI is not installed, it will prompt you to confirmation dialog to install azure CLI. Enter `Y` to proceed.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/azure_cli.png)
+  ![Powershell deployment guide](images/azure_cli.png)
 
 >**Note** : Restart the Powershell after Azure CLI is installed. The script will automatically **exit** just after CLI application installation. It will ask you to open a new session and re-run the script.
 
 - If the azure CLI application is already installed, the script will check if the following modules are installed.
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/check_modules.png)
+  ![Powershell deployment guide](images/check_modules.png)
 
 > Note: The script requires Azure CLI `v.2.2` or later. The script will install Azure CLI if its not already installed. If it is already installed, make sure its `v2.2` or later.
 
 - The script will prompt *twice* for authentication during execution, once to get access to the Azure subscription, and the other to get access to Azure Active Directory. Please login using an account that has **contributor** role or higher.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/login_screen_first.png)
+  ![Powershell deployment guide](images/login_screen_first.png)
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/login_screen_second.png)
+  ![Powershell deployment guide](images/login_screen_second.png)
 
 - The script will next validate if the Azure resources exists in the selected region and if the resources names are available. If resources with same name already exist, the script will show a confirmation box asking it should update the existing resources. Enter `Y` to proceed.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/resource_availability.png)
+  ![Powershell deployment guide](images/resource_availability.png)
 
 - If Azure AD application (user or author) exist in the tenant, the script will show confirmation dialog to update current applications and configurations. Choose `Y` to update them.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/update_ad_app.png)
+  ![Powershell deployment guide](images/update_ad_app.png)
 
 - If the ARM template deployment completes successfully, script will prompt you to update the AD app settings &quot;Admin consent permissions is required for app registration using CLI&quot;. After choosing yes, the script will provide admin consent to AD app.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/admin_consent.png)
+  ![Powershell deployment guide](images/admin_consent.png)
 
 > **Note**: Deployment may take an hour or more. Make sure you are connected to the internet. Do not close the Powershell window.
 
 - When the script is completed a `DEPLOYMENT SUCCEEDED` message will be displayed and the script will open the folder that contains the app packages (zip files).
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/deployment_success.png)
+  ![Powershell deployment guide](images/deployment_success.png)
 
 > **Note** - While updating the user app, script may throw a warning message as below. Please ignore this warning, the backend data has been updated.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/warning_message.png)
+  ![Powershell deployment guide](images/warning_message.png)
 
 - The script will finally generate zip files for the User and author application.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/manifest_folder.png)
+  ![Powershell deployment guide](images/manifest_folder.png)
 
 - After running the script. AD apps, Bot/Config Apps, and all required resources will be created.
 - If PowerShell script breaks during deployment, you may run the deployment again if there is no conflict (a resource name already exist in other resource group or another tenant) or refer to Troubleshooting page.
 - If PowerShell script keeps failing, you may share deployment logs (generated in Deployment\logs.zip) with the app template support team.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/log_folder.png)
+  ![Powershell deployment guide](images/log_folder.png)
 
 > Note: If the `tenantId` and `subscriptionTenantId` are different, you may need to grant admin consent for `tenantId` tenant. The script will post a message with the url. Refer to image below.
 
-  ![Powershell deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/admin_consent_url.png)
+  ![Powershell deployment guide](images/admin_consent_url.png)
     
 ---
 

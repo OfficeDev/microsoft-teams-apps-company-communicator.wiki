@@ -54,7 +54,7 @@ Min. execution time = 100 ms.
 
 ## Estimated cost
 
-**IMPORTANT:** This is only an estimate, based on the assumptions above. Your actual costs may vary.
+**IMPORTANT:** This is only an estimate, based on the above usage assumptions. Your actual costs may vary (might be less) depending on the usage.
 
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on June 14 2023, for the West US 2 region.
 
@@ -108,7 +108,7 @@ Min. execution time = 100 ms.
 
 ## Estimated cost - 1M messages
 
-**IMPORTANT:** This is only an estimate, based on the assumptions above. Your actual costs may vary.
+**IMPORTANT:** This is only an estimate, based on the above usage assumptions. Your actual costs may vary.
 
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on June 14 2023, for the West US 2 region.
 
@@ -161,7 +161,7 @@ Min. execution time = 100 ms.
 
 ## Estimated cost - 2M messages
 
-**IMPORTANT:** This is only an estimate, based on the assumptions above. Your actual costs may vary.
+**IMPORTANT:** This is only an estimate, based on the above usage assumptions. Your actual costs may vary.
 
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on June 14 2023, for the West US 2 region.
 
