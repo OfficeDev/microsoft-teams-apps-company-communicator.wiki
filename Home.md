@@ -6,7 +6,7 @@ The app provides an easy interface for designated users to create, preview, coll
 
 It provides a foundation to build custom targeted communication capabilities such as custom telemetry on how many users acknowledged or interacted with a message.
 
-![Company Communicator compose message screen](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images//CompanyCommunicatorCompose.png)
+![Company Communicator compose message screen](images/company-communicator-compose.png)
 
 * [Solution overview](Solution-overview)
     * [Data stores](Data-stores)
