@@ -37,27 +37,32 @@ If you have CC v5.0, v5.1 or v5.2 deployed and plan to migrate to the latest ver
     * Resource Group Name : Please enter the resource group name where the previous resources were created.
     * Base Resource Name : Please enter the base resource name used in the previous deployment. Base resource name is same as the app service name. 
 
-![DotNet Upgrade](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/dotnet_upgrade_execution.png)
+![DotNet Upgrade](images/dotnet_upgrade_execution.png)
 
 #### Validate .NET 6 upgrade
 - Go to portal.azure.com. Navigate to resource group where all CC resources are deployed. 
 - Click on the App service -> Click on Configuration -> Click on General Settings
 - Check and confirm the .NET version to be .NET 6 (LTS) 
 
-![App Service .NET Version ](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/appservice-dotnet-version.png)
+![App Service .NET Version ](images/appservice-dotnet-version.png)
 
 - Click on *-prep-function -> Click on Configuration -> Click on Function runtime settings.
 - Select the runtime version to be ~4. Similary select for ***-function** and ***-data-function**. 
 
-![App Functions Runtime Version ](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/azurefunctions_runtime_version.png)
+![App Functions Runtime Version ](images/azurefunctions_runtime_version.png)
 
 ### 2. Validate and update the config settings and sync to the lastest code :
 
 1. Go to app service --> Configuration--> Click on New application setting and add below name and values. You can update the value for the header text and the header image as per your organization needs.
     * REACT_APP_HEADERTEXT : Company Communicator
     * REACT_APP_HEADERIMAGE : https://raw.githubusercontent.com/OfficeDev/microsoft-teams-company-communicator-app/main/Source/CompanyCommunicator/ClientApp/src/assets/Images/mslogo.png
-
-        ![Update banner](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/update_banner_title_logo.png)
+    * REACT_APP_AUTHORIZED_USERS_EMAIL : Semicolon-delimited list of the user principal names (UPNs) allowed to delete historical messages.
+    * DisableDeleteUpnCheck : True or False to enable to delete historical messages feature.
+    * AuthorizedDeleteUpns : Semicolon-delimited list of the user principal names (UPNs) allowed to delete historical messages.
+    * DataFunctionUrl :
+     <br> Commercial Tenant - https://[BASE_RESOURCE_NAME]-data-function.azurewebsites.net/api/CompanyCommunicatorDataCleanUpFunction
+     <br> GCCH/DoD Tenant - https://[BASE_RESOURCE_NAME]-data-function.azurewebsites.us/api/CompanyCommunicatorDataCleanUpFunction
+        ![Update banner](images/update_banner_title_logo.png)
 
 1. Verify the WEBSITE_NODE_DEFAULT_VERSION value should be 16.13.0. Please update it to 16.13.0 if any other value is shown.
 1. Save the configuration.
@@ -102,17 +107,17 @@ Please refer [step 2](https://github.com/OfficeDev/microsoft-teams-company-commu
     - **Supported account types**: Select "Accounts in this organizational directory only(Default Directory only - Single tenant)".
     - Leave the "Redirect URI" field blank for now.
 
-        ![Azure AD app registration page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/single_tenant_app_creation.png)
+        ![Azure AD app registration page](images/single_tenant_app_creation.png)
 
 6. Click **Register** to complete the registration.
 
 7. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **My organization only**.
 
-    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/single_tenant_app_overview.png)
+    ![Azure AD app overview page](images/single_tenant_app_overview.png)
 
 8. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret will expire. Click "Add".
 
-    ![Azure AD app secret](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/single_tenant_app_secret.png)
+    ![Azure AD app secret](images/single_tenant_app_secret.png)
 
 9. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -140,9 +145,9 @@ Please refer [step 2](https://github.com/OfficeDev/microsoft-teams-company-commu
     1. Then, to delete the **Application ID URI** there are multiple steps involved. The steps will involve delete and update operation to completely remove the **Application ID URI** from the current Azure AD object Id.
     
     1. Delete the **Application ID URI**.
-    ![Azure AD expose an api page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/delete_application_uri.png)
+    ![Azure AD expose an api page](images/delete_application_uri.png)
     1. Click on the Set **Application ID URI** and then Click on Save.
-    ![Azure AD expose an api page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/set_application_uri.png)
+    ![Azure AD expose an api page](images/set_application_uri.png)
     1. Click **Save** to commit your changes.
 
 1. Back under **Manage**, click on **Manifest**.
@@ -158,7 +163,7 @@ Please refer [step 2](https://github.com/OfficeDev/microsoft-teams-company-commu
 1. Select **API Permissions** blade from the left hand side.
 
     1. Click on **Group.Read.All** permission and then click on remove permission.
-     ![Azure AD api permission page](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/remove_permission.png)
+     ![Azure AD api permission page](images/remove_permission.png)
 
     1. Repeat the same for other permissions. Note: Do not delete the **User.Read** permission.
 
@@ -231,7 +236,7 @@ Please refer [step 2](https://github.com/OfficeDev/microsoft-teams-company-commu
 
 1. Then go to the "Deployment Center" section of the app service. Click on the "Sync" to update the existing app service to the latest code in the GitHub repository.
 
-    ![Screenshot of refreshing code deployment](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/troubleshooting_sourcecontrols.png)
+    ![Screenshot of refreshing code deployment](images/troubleshooting_sourcecontrols.png)
 
 1. Please repeat the above step (step 11) for the function apps.
 
@@ -323,8 +328,8 @@ Continuing from the Azure AD author app registration page where we ended Step 3.
 
     * Click on **Add Permissions** to commit your changes.
 
-    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_1.png)
-    ![Azure AD API permissions](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/multitenant_app_permissions_2.png)
+    ![Azure AD API permissions](images/multitenant_app_permissions_1.png)
+    ![Azure AD API permissions](images/multitenant_app_permissions_2.png)
 
     > Please refer to [Solution overview](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Solution-overview#microsoft-graph-api) for more details about the above permissions.
 
@@ -363,7 +368,7 @@ Create two Teams app packages: one to be installed to an Authors team and other 
 1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Name this package `company-communicator-authors.zip`, so you know that this is the app for the author teams.
     * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-    ![image10](https://github.com/OfficeDev/microsoft-teams-apps-company-communicator/blob/main/Wiki/images/file-explorer.png)
+    ![image10](images/file-explorer.png)
 
 1. Delete the `manifest.json` file.
 
