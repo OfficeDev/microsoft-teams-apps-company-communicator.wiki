@@ -157,7 +157,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 
 1. Click on "Purchase" to start the deployment.
 
-    > **Note:** The Bot Service will fail initially. Follow the steps below to resolve the issue.
+    > **Note:** The Bot Service will fail initially with internal server error. Follow the steps below to resolve the issue.
 
 1. While the deployment is still in progress, go to the Resource group. Search for Author Bot Service created by ARM template. Name of Bot Service will be base resource name which was provided earlier.
 
